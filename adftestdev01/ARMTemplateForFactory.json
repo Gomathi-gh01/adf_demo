@@ -1423,36 +1423,6 @@
 			"dependsOn": [
 				"[concat(variables('factoryId'), '/pipelines/PL_FILE_EVENT')]"
 			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/TGR_INGESTION_SCHEDULE')]",
-			"type": "Microsoft.DataFactory/factories/triggers",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"runtimeState": "Stopped",
-				"pipelines": [
-					{
-						"pipelineReference": {
-							"referenceName": "PL_PRACTICE_INDESTION",
-							"type": "PipelineReference"
-						},
-						"parameters": {}
-					}
-				],
-				"type": "ScheduleTrigger",
-				"typeProperties": {
-					"recurrence": {
-						"frequency": "Day",
-						"interval": 1,
-						"startTime": "2026-11-30T10:25:00",
-						"timeZone": "India Standard Time"
-					}
-				}
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/pipelines/PL_PRACTICE_INDESTION')]"
-			]
 		}
 	]
 }

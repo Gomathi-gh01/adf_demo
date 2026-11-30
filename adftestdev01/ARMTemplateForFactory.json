@@ -820,6 +820,7 @@
 				"activities": [
 					{
 						"name": "Read_customer_table",
+						"description": "Reads the customer tables",
 						"type": "Lookup",
 						"dependsOn": [],
 						"policy": {

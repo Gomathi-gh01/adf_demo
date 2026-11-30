@@ -1,0 +1,22 @@
+{
+	"name": "adftestdev01",
+	"properties": {
+		"globalParameters": {
+			"email_recipient": {
+				"type": "string",
+				"value": "gomathi11600@gmail.com"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0f5569b7-aa73-40d0-9658-7c6eef95605e",
+		"tenantId": "ceb6ebc3-5c0d-4bf8-ba85-0152fb4a4aba"
+	}
+}
